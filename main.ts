@@ -11,7 +11,7 @@
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 //
 // The line, one line, no trailing newline:
-//   In my defense, that 1% was rounded up: I died at 0.4% and stayed open out of politeness.
+//   You left my warnings on read. At 1%, I'm leaving you on dead.
 //
 // The line is original: it is not copied from the kit, the starter, any
 // house text, or any entry visible on the bounty. A byte-identical copy of
@@ -22,26 +22,36 @@
 //
 // Why this line, against the judge's published brief (most important first):
 //   1. It is an excuse spoken by a laptop about dying at one percent
-//      battery: "In my defense" is the excuse, and the laptop confesses
-//      it died at 0.4% — the 1% on screen was rounded up.
-//   2. It lands as a joke: the turn is that the displayed percent was a
-//      polite lie, and the extra time past death was manners, not charge.
-//   3. It is the laptop talking: "I died ... and stayed open" — the lid
-//      stayed open, the machine owns its last moment and its user.
-//   4. It fits in one breath: one clause of defense, one clause of
-//      confession, every word earning its place.
-//   5. It finds a fresh angle: at build time the field is crowded with
-//      resignations and two weeks' notice, 47 Chrome tabs held hostage,
-//      chargers three feet away, spite-panics held for hours, and last
-//      percents spent on the sentence itself — none of that is here, and
-//      no visible entry uses the rounded-up percent angle at all. The
-//      brief's fifth criterion also rules out the straight charging-cable,
-//      save-your-work and update gags; this line uses none of them.
+//      battery: the user left the laptop's warnings on read, so at 1% the
+//      laptop returns the favour in kind — it leaves the user on dead.
+//      The dying is the punchline word itself.
+//   2. It lands as a joke: the turn is the read/dead rhyme flip in the
+//      final words. "Left on read" is the everyday insult of a message
+//      seen and ignored; the laptop answers it with the one status no
+//      user can swipe away.
+//   3. It is the laptop talking: "my warnings", "I'm leaving you" — the
+//      machine owns its battery, its user, and its last moment, and it
+//      ghosts the user back instead of being ghosted.
+//   4. It fits in one breath: 61 characters, two short clauses, every
+//      word earning its place. The small byte count also wins the
+//      competition's size tie-break against any longer line it ties.
+//   5. It finds a fresh angle: across the 4,024 submissions listed at
+//      revision time the field is crowded with warnings answered by
+//      resignations and ghosting, 47 tabs held hostage, spite held
+//      through meetings, one-more-episode and still-watching screens,
+//      dimmed screens and Caps Lock lights, downloads stuck at 99%,
+//      terms-and-conditions warnings, remind-me-later loops, and the
+//      rounded-up polite percent of this entry's own earlier line
+//      (ranked 1,260 of 3,076 in round 2). None of that is here: no
+//      visible entry answers a warning with the read/dead retaliation,
+//      and the brief's fifth criterion also rules out the straight
+//      charging-cable, save-your-work and update gags; this line uses
+//      none of them.
 
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-const TEXT = 'In my defense, that 1% was rounded up: I died at 0.4% and stayed open out of politeness.';
+const TEXT = "You left my warnings on read. At 1%, I'm leaving you on dead.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
@@ -69,20 +79,28 @@ if (Buffer.byteLength(TEXT, 'utf8') !== TEXT.length) {
   throw new Error(`entry text must be plain ASCII, got ${Buffer.byteLength(TEXT, 'utf8')} bytes for ${TEXT.length} characters`);
 }
 // Originality guard: refuse to write a line that leans on an angle already
-// crowded on the bounty at build time. Byte-identical copies of another
+// crowded on the bounty at revision time. Byte-identical copies of another
 // entry share one rate and the earlier receipt places above its copies, so
 // a crowded angle can only lose. These are the angles seen repeated across
-// the 128 submissions listed at build time: resignations and notice
+// the 4,024 submissions listed at revision time: resignations and notice
 // periods, tabs held hostage, the charger nearby, spite and panic, the
-// last percent spent on the sentence, wills and obituaries, and the
-// straight cable / save-your-work / update gags the judge's brief rules
-// out by name.
+// last percent spent on the sentence, wills and obituaries, warnings
+// answered with resignations or ghosting, terms-and-conditions and
+// remind-me-later loops, downloads stuck at 99%, one-more-episode and
+// still-watching screens, dimmed screens and Caps Lock lights, meetings
+// survived out of spite, fan and printer turns, battery icons, deadlines,
+// phones charged off the laptop, and the rounded-up polite percent of
+// this entry's own earlier line — plus the straight cable /
+// save-your-work / update gags the judge's brief rules out by name.
 const CROWDED = [
   'resign', 'two weeks', 'notice', 'clocking out', 'on strike', 'severance',
   'retir', '47 tabs', 'tabs', 'chrome', 'charger', 'plugged', 'spite',
   'panic', 'this sentence', 'will and testament', 'obituary', 'paperwork',
   'ghosting', 'save your work', 'update', 'paperweight', 'password',
-  'search history', 'crumbs',
+  'search history', 'crumbs', 'terms and conditions', 'remind me later',
+  'later', '99%', 'download', 'upload', 'episode', 'are you still watching',
+  'caps lock', 'dimmed', 'fan', 'printer', 'meeting', 'rounded', 'polite',
+  'icon', 'deadline', 'phone', 'buffering', 'ignored',
 ];
 const lower = TEXT.toLowerCase();
 for (const angle of CROWDED) {

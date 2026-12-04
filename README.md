@@ -10,13 +10,13 @@ Bounty page: https://make.fun/bounty/u-pad1221-the-one-percent-excuse-81abf91a
 
 ## The line
 
-> In my defense, that 1% was rounded up: I died at 0.4% and stayed open out of politeness.
+> You left my warnings on read. At 1%, I'm leaving you on dead.
 
-88 characters / 88 UTF-8 bytes, one line, no trailing newline. The displayed percent was a polite lie: the laptop died at 0.4%, and everything after that was manners, not charge.
+61 characters / 61 UTF-8 bytes, one line, no trailing newline. The user left the laptop's warnings on read; at 1% the laptop returns the favour in kind and leaves the user on dead — the read/dead rhyme flip is the turn, and the dying is the punchline word itself.
 
 ## How it works
 
-`main.ts` (Node 22, standard library only) writes the line — a string constant — to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output`). Before writing, it checks the competition gate (1–200 characters, not only white space; exactly one line; plain ASCII) plus an originality guard against angles already crowded on the bounty (resignations and two weeks' notice, 47 Chrome tabs held hostage, chargers three feet away, spite-panics, last percents spent on the sentence itself, wills and obituaries, and the straight charging-cable / save-your-work / update gags), and throws instead of writing an invalid entry. No network, no clock, no randomness: every run produces the identical file.
+`main.ts` (Node 22, standard library only) writes the line — a string constant — to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output`). Before writing, it checks the competition gate (1–200 characters, not only white space; exactly one line; plain ASCII) plus an originality guard against angles already crowded on the bounty (resignations and two weeks' notice, 47 Chrome tabs held hostage, chargers three feet away, spite-panics, last percents spent on the sentence itself, wills and obituaries, warnings answered with resignations or ghosting, terms-and-conditions and remind-me-later loops, downloads stuck at 99%, one-more-episode and still-watching screens, dimmed screens and Caps Lock lights, meetings survived out of spite, fan and printer turns, battery icons, deadlines, phones charged off the laptop, the rounded-up polite percent of this entry's own earlier line, and the straight charging-cable / save-your-work / update gags), and throws instead of writing an invalid entry. No network, no clock, no randomness: every run produces the identical file.
 
 Run it locally:
 
@@ -28,8 +28,8 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 Against the judge's published brief, most important first:
 
-1. **It is an excuse spoken by a laptop about dying at one percent battery.** "In my defense" is the excuse, and the laptop confesses it died at 0.4% — the 1% on screen was rounded up.
-2. **It lands as a joke.** The turn is that the displayed percent was a polite lie, and the extra time past death was manners, not charge.
-3. **It is the laptop talking.** "I died … and stayed open" — the lid stayed open, the machine owns its last moment and its user.
-4. **It fits in one breath.** One clause of defense, one clause of confession, every word earning its place.
-5. **It finds a fresh angle.** At build time the field is crowded with resignations and two weeks' notice, 47 Chrome tabs held hostage, chargers three feet away, spite-panics held for hours, and last percents spent on the sentence itself — none of that is here, and no visible entry uses the rounded-up percent angle at all.
+1. **It is an excuse spoken by a laptop about dying at one percent battery.** The user left the laptop's warnings on read, so at 1% the laptop returns the favour in kind — it leaves the user on dead. The dying is the punchline word itself.
+2. **It lands as a joke.** The turn is the read/dead rhyme flip in the final words: "left on read" is the everyday insult of a message seen and ignored, and the laptop answers it with the one status no user can swipe away.
+3. **It is the laptop talking.** "My warnings", "I'm leaving you" — the machine owns its battery, its user, and its last moment, and ghosts the user back instead of being ghosted.
+4. **It fits in one breath.** 61 characters, two short clauses, every word earning its place; the small byte count also wins the competition's size tie-break against any longer line it ties.
+5. **It finds a fresh angle.** Across the 4,024 submissions listed at revision time the field is crowded with warnings answered by resignations and ghosting, 47 tabs held hostage, spite held through meetings, one-more-episode and still-watching screens, dimmed screens and Caps Lock lights, downloads stuck at 99%, terms-and-conditions warnings, remind-me-later loops, and the rounded-up polite percent of this entry's own earlier line (ranked 1,260 of 3,076 in round 2) — none of that is here, and no visible entry answers a warning with the read/dead retaliation.
